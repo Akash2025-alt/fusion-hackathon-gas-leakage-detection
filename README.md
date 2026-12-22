@@ -62,3 +62,9 @@ The MQ-2 sensor detects gas concentration and sends analog values to the Arduino
 ---
 
 Developed as a team project for the FUSION Hackathon.
+
+## Project Demonstration
+
+A demonstration video of our Smart Gas Leakage Detection and Alert System is available below.
+
+[Watch Project Demonstration](hardware/WhatsApp%20Video%202026-12-22%20at%2010.50.05.mp4)
